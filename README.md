@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Strip AI - Agentic AI Assistant
 
 🤖 **A Hybrid AI Application combining Generative AI with Agentic AI capabilities to save your time, effort, and energy.**
@@ -133,3 +134,6 @@ Visit http://localhost:8501 in your browser.
 
 ## License
 MIT License - Commercial use prohibited without prior written permission.
+=======
+# Generative_AIAgent
+>>>>>>> origin/main
